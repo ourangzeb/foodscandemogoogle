@@ -1,0 +1,7 @@
+{
+  "name": "Copy of FoodScan Pro - QR Restaurant Management",
+  "description": "A comprehensive restaurant management system featuring POS, KDS, QR ordering, and role-based access for Admin, Managers, Operators, and Chefs.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
